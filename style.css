@@ -1,0 +1,40 @@
+.header{
+ background-color: #e757f7;
+ padding: 10px;
+ font-family: "Arial"; 
+ color: white;
+}
+  .footer{
+ background-color: #e757f7;
+ padding: 10px;
+ font-family: "Arial"; 
+ color: white;
+    display: flex;
+}
+
+   
+.footer-column{
+margin: 20px;
+ flex: 50%;
+}
+
+main{
+background-color: #f757bf;
+padding: 20px;
+}
+
+.post{
+background-color: #f2a5d7; 
+padding: 20px;
+border-radius: 10px;
+margin-bottom: 20px;  
+display: flex; 
+}  
+.post img{
+  height: 400px; 
+  margin: 20px;
+}
+
+
+
+
